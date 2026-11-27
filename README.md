@@ -22,10 +22,45 @@ O projeto busca antecipar problemas relacionados ao consumo de água, eventos cl
 
 ## Integrante
 
-Fabricio Cardoso de Oliveira
+Fabricio Cardoso de Oliveira - RM561827
 
 ## Como executar
 
 ```bash
 flutter pub get
 flutter run
+## Impacto Social
+
+O CitizenWatch auxilia gestores públicos e cidadãos na identificação antecipada de situações relacionadas ao consumo de água, riscos climáticos e ocorrências urbanas, contribuindo para decisões mais rápidas e eficientes.
+
+---
+
+## Alertas e Limitações
+
+Os alertas são gerados a partir de regras simples baseadas em limites pré-definidos.
+
+Exemplos:
+- Consumo de água acima da média histórica.
+- Alta probabilidade de chuva.
+- Possível risco de alagamento.
+
+Limitações:
+- Os dados atuais são simulados.
+- Não há integração com fontes externas em tempo real.
+- As previsões possuem caráter informativo.
+
+Importante:
+A decisão final deve sempre ser tomada por um ser humano.
+
+---
+
+## Privacidade e Inclusão
+
+- Nenhum dado pessoal é armazenado permanentemente.
+- O formulário de ocorrências possui finalidade exclusivamente demonstrativa.
+- Interface simples e acessível.
+- Uso de componentes nativos do Material Design.
+
+---
+
+## Estrutura do Projeto
