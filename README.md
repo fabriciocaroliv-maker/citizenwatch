@@ -26,9 +26,26 @@ Fabricio Cardoso de Oliveira - RM561827
 
 ## Como executar
 
-```bash
+Clone o repositório:
+
+Shell
+git clone https://github.com/fabriciocaroliv-maker/citizenwatch.git
+
+Acesse o projeto:
+
+Shell
+cd citizenwatch
+
+Instale as dependências:
+
+Shell
 flutter pub get
+
+Execute a aplicação:
+
+Shell
 flutter run
+
 ## Impacto Social
 
 O CitizenWatch auxilia gestores públicos e cidadãos na identificação antecipada de situações relacionadas ao consumo de água, riscos climáticos e ocorrências urbanas, contribuindo para decisões mais rápidas e eficientes.
@@ -64,3 +81,21 @@ A decisão final deve sempre ser tomada por um ser humano.
 ---
 
 ## Estrutura do Projeto
+lib
+│
+├── main.dart
+│
+├── screens
+│   ├── home_screen.dart
+│   ├── water_screen.dart
+│   ├── climate_screen.dart
+│   ├── alerts_screen.dart
+│   ├── occurrence_screen.dart
+│   └── settings_screen.dart
+│
+├── widgets
+│   └── dashboard_card.dart
+│
+├── models
+├── providers
+└── services
