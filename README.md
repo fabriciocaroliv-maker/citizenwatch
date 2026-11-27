@@ -1,17 +1,31 @@
-# citizenwatch
+# CitizenWatch
 
-A new Flutter project.
+Sistema de Inteligência Territorial para monitoramento de recursos, clima e alertas preditivos.
 
-## Getting Started
+## Problema
 
-This project is a starting point for a Flutter application.
+O projeto busca antecipar problemas relacionados ao consumo de água, eventos climáticos e ocorrências urbanas para auxiliar gestores públicos e cidadãos.
 
-A few resources to get you started if this is your first Flutter project:
+## Funcionalidades
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Dashboard de Água
+- Dashboard Climático
+- Alertas Preditivos
+- Registro de Ocorrências
+- Configurações
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tecnologias
+
+- Flutter
+- Dart
+- Material Design
+
+## Integrante
+
+Fabricio Cardoso de Oliveira
+
+## Como executar
+
+```bash
+flutter pub get
+flutter run
