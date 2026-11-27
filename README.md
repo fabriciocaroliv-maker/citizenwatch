@@ -81,21 +81,13 @@ A decisão final deve sempre ser tomada por um ser humano.
 ---
 
 ## Estrutura do Projeto
-lib
-│
-├── main.dart
-│
-├── screens
-│   ├── home_screen.dart
-│   ├── water_screen.dart
-│   ├── climate_screen.dart
-│   ├── alerts_screen.dart
-│   ├── occurrence_screen.dart
-│   └── settings_screen.dart
-│
-├── widgets
-│   └── dashboard_card.dart
-│
-├── models
-├── providers
-└── services
+<img width="272" height="463" alt="image" src="https://github.com/user-attachments/assets/b5c32b50-6a5a-4d83-9f20-1c0bddb46955" />
+
+| :---: | :---: |
+
+
+| <img width="1917" height="1022" alt="Captura de tela 2026-11-27 003652" src="https://github.com/user-attachments/assets/7b2f819d-5293-476d-b62c-27b9259afa60" />|
+|<img width="1917" height="1020" alt="Captura de tela 2026-11-27 004236" src="https://github.com/user-attachments/assets/752db77f-cfce-4607-a5c0-cb24cbbc3c98" />|
+|<img width="1917" height="1018" alt="Captura de tela 2026-11-27 004328" src="https://github.com/user-attachments/assets/488f552c-a75a-4a06-b39e-6b307eb09d1f" />|
+|<img width="1917" height="1021" alt="Captura de tela 2026-11-27 004344" src="https://github.com/user-attachments/assets/6d939c1f-eab6-45b9-a897-866a3410b9e8" />|
+|<img width="1917" height="1013" alt="Captura de tela 2026-11-27 004441" src="https://github.com/user-attachments/assets/ff95da44-08d7-4a3f-871e-4d86e0513724" />|
